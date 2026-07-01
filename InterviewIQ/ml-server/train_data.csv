@@ -1,0 +1,321 @@
+question,answer,score,label
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.38222341120411,excellent
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,59.1490835722967,average
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",93.65826456560897,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,86.87215048418906,good
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.58429165620449,average
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",93.20126852401887,excellent
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",96.38842599367754,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",91.47968248718198,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",96.91188427429753,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,86.88902890766121,good
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.910445132192116,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.690996775885,average
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.18983309656149,good
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.84547672973632,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,1.6377288972597368,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",91.39548456886692,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.67010144824515,average
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,28.699448246752933,poor
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.010584074789016,average
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.18019764835417,good
+Explain what a REST API is.,It is an API that rests.,0.0,poor 
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.30095778169699,average
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,93.70661247016989,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",91.36125004913853,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",95.74285820826735,excellent
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,93.51187279564506,excellent
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,41.73973898930384,poor
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",99.30285342086232,excellent
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,49.26082112966927,average
+How does garbage collection work in Java?,You don't have to use malloc and free.,28.584106266782676,poor
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,86.14610943501997,good
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.70965492088398,average
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.3104380520082,good
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.75999756775381,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,1.4227336547514073,poor
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,48.241684445702795,average
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.03745036138677,average
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.32824164539223,good
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",83.2674823715595,good
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",90.8153119202308,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",96.51634717462395,excellent
+Explain what a REST API is.,It is an API that rests.,0.5006986209678121,poor
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,51.07653661148898,average
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,49.29647372284718,average
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,95.48843401651297,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.46928614877982,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.75654064550716,good
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",93.35354170716764,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,85.67175939731379,good
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,1.7247660512033764,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.30112872671604,excellent
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.13226262084003,poor
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.656693059808877,poor
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.15672022891879,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",91.39808140546545,excellent
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,96.666636581425,excellent
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",91.07031982841796,excellent
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.20446561377929,excellent
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",93.31872502659097,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.14320574253799,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",84.2313407634883,good
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",94.71458039695057,excellent
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,49.25657760205077,average
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",88.26537278262711,excellent
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",96.55691632113528,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,20.41368339007293,poor
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,83.80831274259836,good
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.31058775814003,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.094217028029355,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.5151593578097,excellent
+Explain what a REST API is.,It is an API that rests.,1.3017151390962507,poor
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.31715086658119,good
+How does garbage collection work in Java?,You don't have to use malloc and free.,29.5787093542216,poor
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",85.41890878192935,good
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.0241115439379,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,83.81797706904965,good
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,18.106066713827637,poor
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,86.7459981780855,good
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",83.94242300102341,good
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,38.44888729024053,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,20.29654496362468,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.47971084108714,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",91.31156548471992,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.89913475520265,average
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",94.15184479900276,excellent
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,61.579962887059764,average
+How does garbage collection work in Java?,You don't have to use malloc and free.,30.857121457853033,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,19.55923130368156,poor
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",84.56922578007374,good
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.847370731709304,poor
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",90.99278786390401,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",84.38314479765933,good
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,38.648588555110344,poor
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.20578263141913,good
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.85858292021408,good
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",83.5111966300139,good
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,59.58966759247153,average
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,61.03692155122427,average
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,65.4169418645404,average
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,60.00873926653802,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,41.66664909385619,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.57154442992842,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.00070267114707,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",94.02093572854028,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,28.392480762410948,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,65.19158986774602,average
+Explain what a REST API is.,It is an API that rests.,1.3155328347494453,poor
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,41.06686954173439,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.72754075954624,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.56903180423447,excellent
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,59.199761833506045,average
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",94.29730863135246,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.447420212162616,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,94.3186980213209,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,19.56554486741635,poor
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",94.57621825315283,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,83.86655510044069,good
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,95.39230996563948,excellent
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.98936077095561,average
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,96.46422535546796,excellent
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,38.95117791226109,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.79287261646077,average
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",94.62322572504752,excellent
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,60.17359482506601,average
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.20001573887937,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,41.862589433779384,poor
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,61.803910101614974,average
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,21.60154676157723,poor
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,19.158486474622293,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",96.55014503851234,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.96695342638068,good
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.20624504281386,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",91.77883687458763,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,20.98861081434461,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,93.02383261369083,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.88169041191978,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.314714889037337,poor
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.89002764778529,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.85906103959772,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,20.707831882374013,poor
+Explain what a REST API is.,It is an API that rests.,0.1756760356709095,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,94.20486153927426,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,18.978378200734976,poor
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.4112589589913,average
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,19.16613189399002,poor
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.83932478803525,poor
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.49610324378106,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",93.8851194618568,excellent
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,38.185118546257854,poor
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,59.98554947264647,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,40.84617988479158,poor
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,1.836588788244737,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,18.039938194026853,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.56824316934396,average
+How does garbage collection work in Java?,You don't have to use malloc and free.,29.480242470337174,poor
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.77944452723687,average
+How does garbage collection work in Java?,You don't have to use malloc and free.,29.823026352855862,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.82091177688686,excellent
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,49.500352981078784,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.70191801793961,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,93.79233399752346,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",85.39602483945495,good
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,1.6324795629344813,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",94.84046689731163,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",85.90628782727063,good
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",94.78794640149631,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.89789535201572,average
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.84791840084655,good
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,65.12483620220816,average
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.16809612090824,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.85483534681994,poor
+How does garbage collection work in Java?,You don't have to use malloc and free.,29.7690584515749,poor
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",88.01141692723114,excellent
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",94.22513373666519,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.32891506454865,good
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.18931673927937,average
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.988489645332486,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.9921462650224,poor
+How does garbage collection work in Java?,You don't have to use malloc and free.,30.45551731960265,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,95.48114657723536,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.62380083440043,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.51542386755737,good
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",89.21100572653467,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.73264477565527,average
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",85.74470659563433,good
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,49.23888317203692,average
+How does garbage collection work in Java?,You don't have to use malloc and free.,28.832532228629322,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,94.48960329005125,excellent
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",88.89641041963905,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",94.081241640121,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,18.63541050982736,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",88.1761548173246,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",95.61497058110139,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",84.24865153938384,good
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.39132995344661,excellent
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,93.42995502833391,excellent
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",99.4978484414048,excellent
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,21.450842130867272,poor
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.277768247004346,poor
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.75872081476243,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.3696360144347,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",90.6779706735227,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.8271784754418,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.488336704286,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,41.613053811468376,poor
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",91.43352225471965,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",89.67576060761495,excellent
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",100.0,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.78554990834945,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",95.96107372220656,excellent
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,38.99362613543893,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,19.674114182201958,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,96.73234429620742,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",89.6275843872545,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.46353759598445,average
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.62412317638366,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,63.005821478252635,average
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,83.48098485394259,good
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",93.83109964293257,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,20.856655445965817,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.02302156268112,average
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",84.69614480592094,good
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.04474816309928,average
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.00311245809242,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.02783371923913,average
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,95.34261610219913,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",90.91966443683987,excellent
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",93.20990462388251,excellent
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",90.30436211446475,excellent
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.219093930056914,poor
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.221042884807034,average
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",95.7837499346046,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,86.18114717563492,good
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,51.03586688022438,average
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,38.063937772178406,poor
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",93.9077424916206,excellent
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",94.1688771204056,excellent
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.97630267486163,good
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,21.57491920821267,poor
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.7210836631600515,poor
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,96.79494439402298,excellent
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",86.02595105844543,good
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,59.456972007761955,average
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.8482530807520035,poor
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,39.84929218237279,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,94.713237018557,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.81509550799224,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,96.4808302525896,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,48.69075462616854,average
+Explain what a REST API is.,It is an API that rests.,0.371109653026227,poor
+Explain what a REST API is.,"REST stands for Representational State Transfer. It is an architectural style for designing networked applications. It relies on a stateless, client-server, cacheable communications protocol, usually HTTP.",88.26368753004292,excellent
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",91.25713190082993,excellent
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.33400946259285,average
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",95.70281912118442,excellent
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.11817293194706,average
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.11245852241075,good
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",96.51085916773286,excellent
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.51152258145967,average
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,61.63845698590279,average
+Explain what a REST API is.,It is an API that rests.,0.0,poor
+What are the main differences between React and Angular?,React is made by Facebook and Angular by Google.,40.931231417957676,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,94.89892193731389,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,1.2857076111562407,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.7121477536895,average
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,66.61923232761787,average
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,48.614116504180885,average
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,83.39602846758437,good
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",95.76526928024103,excellent
+How does garbage collection work in Java?,You don't have to use malloc and free.,28.978874804923613,poor
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+Explain what a REST API is.,It's a way for applications to talk to each other over the web using HTTP methods like GET and POST.,64.3792803778146,average
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,21.098711930903363,poor
+Explain the concept of 'hoisting' in JavaScript.,Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope before code execution. This means you can use a variable or function before it has been declared.,96.58072531884551,excellent
+Explain the concept of 'hoisting' in JavaScript.,Variables are moved to the top.,50.6359054595294,average
+What is the difference between a list and a tuple in Python?,"A list is mutable, meaning it can be changed after creation. A tuple is immutable, so its contents cannot be modified once created. Lists use square brackets [], while tuples use parentheses ().",96.5032935170001,excellent
+Explain the concept of 'hoisting' in JavaScript.,It lifts things up like a crane.,0.0,poor
+What are the main differences between React and Angular?,"React uses a virtual DOM for faster updates, while Angular uses a real DOM with two-way data binding.",85.99746509238437,good
+How does garbage collection work in Java?,You don't have to use malloc and free.,28.290485477002665,poor
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,59.147165101544985,average
+What is the difference between a list and a tuple in Python?,"Both are sequences in Python, but lists can be modified after they are created, whereas tuples cannot. Lists are defined with [] and tuples with (). Tuples are generally slightly faster and consume less memory.",98.12300838376517,excellent
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,60.70829815470549,average
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",88.23386869360505,excellent
+What is the difference between a list and a tuple in Python?,Lists are mutable and tuples are immutable.,58.76561020847323,average
+How does garbage collection work in Java?,You don't have to use malloc and free.,31.4411713908604,poor
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,19.867404809261046,poor
+What are the main differences between React and Angular?,"React is a library focused on the UI layer, using a virtual DOM and JSX. Angular is a full-fledged framework that includes routing, state management, and HTTP client out of the box.",96.93127850222113,excellent
+What is the difference between a list and a tuple in Python?,A list is like an array but better. Tuples are also like arrays.,20.02098539784502,poor
+How does garbage collection work in Java?,Garbage collection in Java is the process of automatically freeing memory by destroying objects that are no longer referenced by the program.,84.50424085651228,good
+How does garbage collection work in Java?,"Java automatically manages memory. If an object has no references, the JVM's garbage collector reclaims its memory.",91.47001261343989,excellent

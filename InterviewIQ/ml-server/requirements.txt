@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+torch
+transformers
+sentence-transformers
+scikit-learn
+pandas
+numpy
+tqdm
